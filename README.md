@@ -11,13 +11,15 @@
 
 # WaygateServer
 
-[Dimraeth](https://store.steampowered.com/app/2402680/) has no dedicated server. Its multiplayer is a Steam lobby hosted from one player's copy of the game. WaygateServer adds a Dimraeth dedicated server you run on a Windows PC. Players join it by IP with the [Waygate app](https://github.com/HumanGenome/Waygate).
+WaygateServer is a community-made [Dimraeth](https://store.steampowered.com/app/2402680/) dedicated server for Windows, with a live map. Players join it by IP with the [Waygate app](https://github.com/HumanGenome/Waygate).
+
+Dimraeth also has its own dedicated server for Windows and Linux, the Dimraeth Dedicated Server app in your Steam library under Tools. Players join it from the game's server browser, without Waygate. WaygateServer doesn't use that app: it runs on the game's own files.
 
 ## What it does
 
 - Runs Dimraeth with no screen, no desktop session and no Steam login
-- Leaves a world alone when this game version can't read it, and says why in the boot report. The game on its own moves that world aside and starts a new one
-- Tells a player in the app, before they connect, when their game version doesn't match the server's. The game on its own just drops them
+- Leaves a world alone when this game version can't read it, and says why in the boot report
+- Tells a player in the app, before they connect, when their game version doesn't match the server's
 - Join by IP: players connect straight to its IP and port
 - Has no character of its own, so it doesn't count toward the player limit, lead the party or show up in the player list
 - Live map: its own web page shows the world drawn from the game's own pixels, every player's position every five seconds and fog of war over ground nobody has found yet, plus the console, who's playing and Discord alerts
@@ -28,7 +30,7 @@
 - An activity list: who joined, left, died and what killed them, levelled up, beat a boss or was turned away, and when the server started and stopped. Names and character ids only, never chat or addresses, and never more than 2 MB (`waygate/events.jsonl`). Server tools read it with `GET /api/v1/events`
 - `GET /api/v1/players/known` lists every character this world has seen and where each was last
 - Ban and whitelist players by character and address. Both last through restarts
-- Shows up in server lists: answers Source server queries on the port above the game port
+- Discord bots and server-query tools can see it: it answers Source server queries on the port above the game port
 - Password protection
 - Up to 8 players, the game's own limit
 
