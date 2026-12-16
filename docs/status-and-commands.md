@@ -97,8 +97,9 @@ From 0.3.11 this is said in words:
 - Two builds are the same when the game's version strings match; the Steam build ids decide only
   when a string is missing. A side that could not be read is never treated as different.
 
-To update your server, stop it, update the game files (SteamCMD `app_update 2402680`), unzip the
-newest WaygateServer release over it, then start it.
+To update your server, stop it, update the game files (SteamCMD `app_update 2402680`), copy
+everything inside the newest WaygateServer zip's `WaygateServer\bepinex` folder over the server
+folder, then start it.
 
 Apps before 0.3.11 send ticket v1 or v2, which carry no build; they are admitted as before and
 fall back to the game's own silent drop on a build difference. The app sends v3 only to a server
