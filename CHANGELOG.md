@@ -11,6 +11,24 @@ section here cannot be released.
 
 ## [Unreleased]
 
+## [0.3.25] - 2026-12-17
+
+### Server
+
+#### Changed
+
+- Runs on Dimraeth 0.109, the December 15 update.
+- The game removed its New Characters Only world setting, so that setting no longer does anything.
+- The admin API checks a second signature, sent in the X-Waygate-Signature-2 header, that also covers the part of the address after the question mark. Reading the console or the activity list, and any request with something after the question mark, now needs it. Other requests work as before.
+
+### Client
+
+#### Changed
+
+- Joins servers on Dimraeth 0.109.
+- When a server hasn't updated to your version of Dimraeth yet, Connect says just that.
+- A refused admin password in the console now says the server blocks your PC for a while after 5 wrong tries in 10 minutes.
+
 ## [0.3.23] - 2026-11-26
 
 ### Server

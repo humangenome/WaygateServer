@@ -88,18 +88,17 @@ From 0.3.11 this is said in words:
   the folder has no Steam manifest). The A2S version field is the game's version string, as it
   has been since 0.1.2.
 - The app compares that with the game installed on the player's PC before it starts the game,
-  and stops with the side that has to move: "This server is on an older game version. Its owner
-  needs to restart it." or "Your game is older than this server: update Dimraeth in Steam." The
-  client mod makes the same comparison inside the game before it connects.
+  and stops with the side that has to move: "This server hasn't updated to your version of Dimraeth
+  yet." or "Your game is older than this server: update Dimraeth in Steam." The client mod makes the same comparison inside the game before it connects.
 - The join ticket (v3) carries the player's build. A player on another build is refused at the
   join, and the console says so once a minute at most:
-  `A player on game version eDev 0.107.7694 could not join: this server runs the older eDev 0.107.7689. Restart the server to update it.`
+  `A player on game version eDev 0.107.7694 could not join: this server runs the older eDev 0.107.7689.`
   With Discord alerts on, that line is a join alert.
 - Two builds are the same when the game's version strings match; the Steam build ids decide only
   when a string is missing. A side that could not be read is never treated as different.
 
-"Restart the server to update it" is true where the start script updates the game first. If
-yours does not, update the game files (SteamCMD `app_update 2402680`) and then start the server.
+To update your server, stop it, update the game files (SteamCMD `app_update 2402680`), unzip the
+newest WaygateServer release over it, then start it.
 
 Apps before 0.3.11 send ticket v1 or v2, which carry no build; they are admitted as before and
 fall back to the game's own silent drop on a build difference. The app sends v3 only to a server
