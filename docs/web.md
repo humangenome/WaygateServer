@@ -61,20 +61,28 @@ Behind NAT, forward TCP `game port + 5` like the two UDP ports. The page is plai
 
 ```ini
 [Web]
-Enable = true        # serve the page
-Port = 0             # 0 = game port + 5
-PublicMap = true     # false = the map needs the password too
-FogOfWar = off       # world = the page starts with every region no player has discovered yet under the game's own fog
-PublicLayers = quests,bosses,people,progress   # the live layers someone who has not unlocked the page sees; all, or none. Unlocked, the page shows every layer
-WebRoot =            # optional folder overriding the page files, for editing the page
+# serve the page
+Enable = true
+# 0 = game port + 5
+Port = 0
+# false = the map needs the password too
+PublicMap = true
+# world = the page starts with every region no player has discovered yet under the game's own fog
+FogOfWar = off
+# the live layers someone who has not unlocked the page sees; all, or none. Unlocked, the page shows every layer
+PublicLayers = quests,bosses,people,progress
+# optional folder overriding the page files, for editing the page
+WebRoot =
 
 [Alerts]
-DiscordWebhook =     # set from the Alerts tab or here
+# set from the Alerts tab or here
+DiscordWebhook =
 OnJoinLeave = true
 OnDeath = true
 OnFull = true
 OnStartStop = true
-RoundupHours = 0     # 0 = never
+# 0 = never
+RoundupHours = 0
 ```
 
 The layers themselves come from the host mod, and `[Map] Layers = false` in its config (`waygate.cfg`) switches them off for the page and the map feed alike.
