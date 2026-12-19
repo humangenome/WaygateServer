@@ -11,7 +11,7 @@ section here cannot be released.
 
 ## [Unreleased]
 
-## [0.3.25] - 2026-12-17
+## [0.3.26] - 2026-12-19
 
 ### Server
 
@@ -23,11 +23,7 @@ section here cannot be released.
 
 ### Client
 
-#### Changed
-
-- Joins servers on Dimraeth 0.109.
-- When a server hasn't updated to your version of Dimraeth yet, Connect says just that.
-- A refused admin password in the console now says the server blocks your PC for a while after 5 wrong tries in 10 minutes.
+Players join this server with Waygate 0.3.25. Already have Waygate? Download `WaygateSetup-latest.exe` from the [Waygate releases](https://github.com/HumanGenome/Waygate/releases/latest) and run it once. Waygate 0.3.23 and older can't join servers on Dimraeth 0.109, and this time the app doesn't update itself.
 
 ## [0.3.23] - 2026-11-26
 
