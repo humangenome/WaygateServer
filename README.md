@@ -62,7 +62,7 @@ The two UDP ports must be open on the host firewall and forwarded if the server 
 ## Setup
 
 1. Put a copy of Dimraeth's game files on the host (install it through Steam on any PC and copy the game folder, or use SteamCMD with an account that owns the game).
-2. Download `WaygateServer-<version>.zip` from the [latest release](https://github.com/HumanGenome/WaygateServer/releases/latest) and unzip it **over** the game folder, so `winhttp.dll` and `BepInEx\` sit beside `Dimraeth.exe`.
+2. Download `WaygateServer-<version>.zip` from the [latest release](https://github.com/HumanGenome/WaygateServer/releases/latest) and unzip it. Copy everything inside its `WaygateServer\bepinex` folder into the server folder, so `winhttp.dll` and `BepInEx` sit beside `Dimraeth.exe`.
 3. Edit `BepInEx\config\com.humangenome.waygate.host.cfg`: set the gameplay port, the server name, the world name and difficulty, and a join password if you want one.
 4. Start the server from the game folder:
 
@@ -100,7 +100,7 @@ Anyone with the address sees the map and who is playing. The console, kick and b
 
 ## Running it from a panel or a script
 
-`waygate\status.json` is rewritten every 5 seconds with the verdict, ports, player count, roster and uptime. Drop a `waygate\commands.txt` with `save`, `shutdown`, `restart` or `kick <name>` and the server runs it within 2 seconds. Details: [docs/status-and-commands.md](docs/status-and-commands.md).
+`waygate\status.json` is rewritten every 5 seconds while the server runs, with the verdict, ports, player count, roster and uptime. Once the server stops, the file keeps its last snapshot. Drop a `waygate\commands.txt` with `save`, `shutdown`, `restart` or `kick <name>` and the server runs it within 2 seconds. Details: [docs/status-and-commands.md](docs/status-and-commands.md).
 
 ## Rent a server
 
